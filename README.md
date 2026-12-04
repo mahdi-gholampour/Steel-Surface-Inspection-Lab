@@ -6,11 +6,9 @@
 
 A self-contained laboratory for steel-like surface anomaly localization, calibration-separated evaluation and advisory quality records. It implements the full image-to-report workflow, without distributing the original restricted industrial research source, real factory images or model weights.
 
-[Evaluation evidence](evidence/README.md) · [Protocol](docs/protocol.md) · [Robustness experiment](docs/protocol-v2.md) · [Source](steel_inspection/detector.py) · [Tests](tests) · [Verified CI](https://github.com/mahdi-gholampour/mahdi-gholampour/actions/runs/47209127683)
+[Evaluation evidence](evidence/README.md) · [Protocol](docs/protocol.md) · [Robustness experiment](docs/protocol-v2.md) · [Source](steel_inspection/detector.py) · [Tests](tests)
 
-**Historical parent baseline: 37/37 tests passed on Python 3.12 and 3.13 · 336 generated frames across two protocols · 520 evaluation method/frame records per complete CI run**
-
-[Historical regression run after Pillow upgrade](https://github.com/mahdi-gholampour/mahdi-gholampour/actions/runs/47214535501) · [Shared portfolio QA](https://github.com/mahdi-gholampour/mahdi-gholampour/blob/238effb3b9df82210648e4bb39f7e52bd52afd45/docs/portfolio-verification.md)
+[Engineering portfolio](https://github.com/mahdi-gholampour) · [Connected quality information system](https://github.com/mahdi-gholampour/Quality-Operations-Hub)
 
 ## Standalone verification — recorded baseline
 
@@ -114,7 +112,7 @@ docs/               Protocol, provenance and qualification boundaries
 
 This is a new AI-assisted public engineering extension inspired by the industrial inspection problem, written independently from the restricted steel and print-quality research. It uses classical image processing, not a trained deep-learning model. All examples are procedural, and the simulator is not representative evidence of real hot-rolled steel production. The sample demonstrates traceable inspection and evaluation design; it does not claim production accuracy, camera/PLC integration, manufacturing deployment or industrial certification.
 
-The original industrial research remains private; this public sample does not need its source or assets.
+The original industrial research remains private; this public sample does not need its source or assets. The connected [Quality Operations Hub](https://github.com/mahdi-gholampour/Quality-Operations-Hub) consumes an advisory inspection JSON through a validated import boundary. See [the cross-repository case study](https://github.com/mahdi-gholampour/mahdi-gholampour/blob/main/docs/inspection-to-incident.md) and its reproducible checks. The integration does not automatically accept or reject products.
 
 ## Standalone verification
 
@@ -122,4 +120,4 @@ The original industrial research remains private; this public sample does not ne
 
 This repository is prepared from the already-public parent snapshot, preserving the application, original test code, fixtures and recorded evidence. Repository-specific documentation and CI are adapted for independent use. Historical measurements apply only to their cited original runs. The first standalone run is now recorded above; future changes require their own verification.
 
-[Return to engineering portfolio](https://github.com/mahdi-gholampour) · [Connected industrial workflow](https://github.com/mahdi-gholampour/mahdi-gholampour/blob/238effb3b9df82210648e4bb39f7e52bd52afd45/docs/inspection-to-incident.md)
+Historical context: [original parent benchmark run](https://github.com/mahdi-gholampour/mahdi-gholampour/actions/runs/47209127683) · [historical dependency remediation](https://github.com/mahdi-gholampour/mahdi-gholampour/actions/runs/47214535501) · [parent verification](https://github.com/mahdi-gholampour/mahdi-gholampour/blob/main/docs/portfolio-verification.md).
