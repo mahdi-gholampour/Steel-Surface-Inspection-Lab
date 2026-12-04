@@ -1,0 +1,22 @@
+{
+  "source_commit": "238effb3b9df82210648e4bb39f7e52bd52afd45",
+  "environment_python": "3.13.5",
+  "tests_passed": 37,
+  "local_preflight": "success",
+  "standalone_github_ci": "not_run_repository_not_created",
+  "benchmark_rows": {
+    "v1": 208,
+    "v2": 312
+  },
+  "deterministic_reference_match": {
+    "v1": true,
+    "v2": true
+  },
+  "single_image_mask_pixels": 166,
+  "runtime_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "Pillow": "12.3.0"
+  },
+  "scope": "Local smoke and regression tests in available review environment. No claim of production validation, exact pinned CI environment, or owner-independent execution."
+}

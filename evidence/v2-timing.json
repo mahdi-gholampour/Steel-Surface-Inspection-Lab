@@ -1,0 +1,48 @@
+{
+  "environment": {
+    "python": "3.12.16",
+    "system": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pillow": "12.3.0"
+  },
+  "scope": "Per-frame inspect_frame wall time; includes quality, scoring, components and regions; excludes image I/O, generation and rendering.",
+  "methods": {
+    "global": {
+      "test": {
+        "frames": 72,
+        "median_ms": 1.0419020000256296,
+        "p95_ms": 1.2109929999951419
+      },
+      "stress": {
+        "frames": 32,
+        "median_ms": 0.5284100000153558,
+        "p95_ms": 1.153654949970928
+      }
+    },
+    "local": {
+      "test": {
+        "frames": 72,
+        "median_ms": 1.2805675000038264,
+        "p95_ms": 1.336124349998613
+      },
+      "stress": {
+        "frames": 32,
+        "median_ms": 0.6649009999932787,
+        "p95_ms": 1.4921543999946607
+      }
+    },
+    "detrended": {
+      "test": {
+        "frames": 72,
+        "median_ms": 2.6147220000041216,
+        "p95_ms": 2.796292899992636
+      },
+      "stress": {
+        "frames": 32,
+        "median_ms": 1.7548475000239705,
+        "p95_ms": 2.730012549986327
+      }
+    }
+  }
+}

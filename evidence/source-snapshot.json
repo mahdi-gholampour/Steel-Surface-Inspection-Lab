@@ -1,0 +1,41 @@
+{
+  "fixed_evidence_sha256": {
+    "evidence/example-inspection.json": "ac67571fc4b4b1ed7547344582e237203f9b1911fe30f21ffbe8d9c6e66952bc",
+    "evidence/gallery-provenance.json": "21283a507c15082a7daa4fc4601030236f942266d98338874ea55004cf9e49a4",
+    "evidence/v1-gallery.png": "8da1af5fb586e4728486ea87c4ee77a7013d7ecbad3bc00a80fa562153d3402e",
+    "evidence/v1-summary.json": "80962ec7726acb6028b5d0c1334b27985430f648a6a2dd9de0e6bdf6cba031a9",
+    "evidence/v1-timing.json": "d2d25ac4f2093b3ce9e4b6fd93bb419f8265fa2bf13eafd388c64c5b00d00426",
+    "evidence/v2-gallery.png": "32882d7fdbe4c80d74ba56a6693a93a84c5ae45d42c54f6e9c59237102286970",
+    "evidence/v2-summary.json": "4775647e355546b1a4b34a117db24f96530add33188d7e666ecb1f55af9606be",
+    "evidence/v2-timing.json": "1f771db71edc1fbd09e88e078a9063db73b735b5b4614d87edfd6b3160e5d057"
+  },
+  "scope": "AI-assisted public sample; original restricted research excluded; standalone CI not yet executed.",
+  "source_commit": "238effb3b9df82210648e4bb39f7e52bd52afd45",
+  "source_commit_basis": "GitHub archive comment, parent compare confirmed only profile files changed",
+  "source_directory": "public-projects/steel-surface-inspection-lab",
+  "source_repository": "mahdi-gholampour/mahdi-gholampour",
+  "unchanged_import_sha256": {
+    "docs/protocol-v2.md": "95f5726f0516d6fced2a714fd98fcf8cdeabd4c3fc6631688e6ebddb9d81e6a5",
+    "docs/protocol.md": "dee632feec7dd8e53414c2dc94a94733fb8083ef985550f8b952cb02ea7a1b17",
+    "evidence/example-inspection.json": "ac67571fc4b4b1ed7547344582e237203f9b1911fe30f21ffbe8d9c6e66952bc",
+    "evidence/gallery-provenance.json": "21283a507c15082a7daa4fc4601030236f942266d98338874ea55004cf9e49a4",
+    "evidence/v1-gallery.png": "8da1af5fb586e4728486ea87c4ee77a7013d7ecbad3bc00a80fa562153d3402e",
+    "evidence/v1-summary.json": "80962ec7726acb6028b5d0c1334b27985430f648a6a2dd9de0e6bdf6cba031a9",
+    "evidence/v1-timing.json": "d2d25ac4f2093b3ce9e4b6fd93bb419f8265fa2bf13eafd388c64c5b00d00426",
+    "evidence/v2-gallery.png": "32882d7fdbe4c80d74ba56a6693a93a84c5ae45d42c54f6e9c59237102286970",
+    "evidence/v2-summary.json": "4775647e355546b1a4b34a117db24f96530add33188d7e666ecb1f55af9606be",
+    "evidence/v2-timing.json": "1f771db71edc1fbd09e88e078a9063db73b735b5b4614d87edfd6b3160e5d057",
+    "requirements.txt": "c671d53773b037fa8598a15110d6082bdc2c397350648837560954eb307d9dd7",
+    "steel_inspection/__init__.py": "0dfe2af83cff3ce07e36d4be385ad3c3a2677c7963e78f8dc02873a6b058aeca",
+    "steel_inspection/__main__.py": "ab5f2346da1a129ec062dfdee29224fb8b7223c024ab8efd75088687deae7a58",
+    "steel_inspection/benchmark.py": "9df9ecb7413bffdd073e811d61fa7d0eb2de63838d9e46785e8195e6ba9326d8",
+    "steel_inspection/detector.py": "5896b9305421b6198434ae1beabf28e24b94a0b6a152880f703b7997f32de0c3",
+    "steel_inspection/metrics.py": "604c1b7f63563ac0754131786e70b8ecec165d95a56547ee8591131e831df7c1",
+    "steel_inspection/reporting.py": "21ba2be83d566d3b69ef2101edb0684aa04ed2ac0800d074837d9c405c56909b",
+    "steel_inspection/simulator.py": "664e6fba6b0c14f7b504bf36c4ecf02c7b73980d4e4950949440cdd3a22efa60",
+    "tests/test_cli.py": "b2247cca4d18c05826e5d476e0e2ea83ea8a7c5d4ae910f353f9c3c87e5c067a",
+    "tests/test_detector.py": "c9e83d139a0d70730a615cf607bbcf57e39ddc58d5d48de628887e927b0250fe",
+    "tools/check_benchmark.py": "b2c1404e307956bf561e319a43647425997c2ac9755a24dccd4fa213e659aefc",
+    "tools/check_reference.py": "2ff5bcb80b1d9dacfacfb3d68f15f1409abf03732fe698e5dee9274fa3694443"
+  }
+}
