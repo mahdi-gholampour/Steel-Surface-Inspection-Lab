@@ -12,6 +12,12 @@ A self-contained laboratory for steel-like surface anomaly localization, calibra
 
 [Historical regression run after Pillow upgrade](https://github.com/mahdi-gholampour/mahdi-gholampour/actions/runs/47214535501) · [Shared portfolio QA](https://github.com/mahdi-gholampour/mahdi-gholampour/blob/238effb3b9df82210648e4bb39f7e52bd52afd45/docs/portfolio-verification.md)
 
+## Standalone verification — recorded baseline
+
+**37 tests per Python 3.12 / 3.13 environment · 96.18% combined line/branch coverage · both complete benchmark reference checks passed.** [Successful run](https://github.com/mahdi-gholampour/Steel-Surface-Inspection-Lab/actions/runs/47334332110) · [Structured verification](evidence/standalone-verification.json).
+
+Both 208-row V1 and 312-row V2 benchmark outputs passed the recorded settings/metric regression checks. Downloaded reports were identical between the two independent environments. The single-image result has 166 flagged pixels, equal to the mask count; the input digest also matches. NumPy 2.3.5, SciPy 1.17.0 and Pillow 13.0.0 were installed; the audit reported no known advisories among these three packages. All three artifacts were inspected. The full report JSON has additional metadata compared with the historical reference summary; comparison is of the recorded settings and metrics, not byte identity with the summary. All images are generated and the results are not production accuracy.
+
 ## Verified evaluation highlights
 
 The first experiment exposed sensitivity to directional texture and weak or blurred anomalies. The subsequent V2 experiment compares three methods on fresh generated frames with a separate calibration set.
@@ -114,4 +120,6 @@ The original industrial research remains private; this public sample does not ne
 
 [Case study](docs/case-study.md) · [Verification protocol](docs/verification.md) · [Source snapshot](evidence/source-snapshot.json)
 
-This repository is prepared from the already-public parent snapshot, preserving the application, original test code, fixtures and recorded evidence. Repository-specific documentation and CI are adapted for independent use. Historical measurements apply only to their cited original runs. Standalone GitHub Actions results must be verified separately.
+This repository is prepared from the already-public parent snapshot, preserving the application, original test code, fixtures and recorded evidence. Repository-specific documentation and CI are adapted for independent use. Historical measurements apply only to their cited original runs. The first standalone run is now recorded above; future changes require their own verification.
+
+[Return to engineering portfolio](https://github.com/mahdi-gholampour) · [Connected industrial workflow](https://github.com/mahdi-gholampour/mahdi-gholampour/blob/238effb3b9df82210648e4bb39f7e52bd52afd45/docs/inspection-to-incident.md)

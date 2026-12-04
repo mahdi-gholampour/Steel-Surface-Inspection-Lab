@@ -1,0 +1,58 @@
+{
+  "source_commit": "5f727a58e14cf1f4040828aaccad640ecabceb7e",
+  "run_id": 47334332110,
+  "conclusion": "success",
+  "python": {
+    "3.12": {
+      "job_id": 145045722285,
+      "artifact_id": 15840931677,
+      "tests": 37,
+      "coverage_percent": 96.17590822179733
+    },
+    "3.13": {
+      "job_id": 145045722213,
+      "artifact_id": 15841253291,
+      "tests": 37,
+      "coverage_percent": 96.17590822179733
+    }
+  },
+  "benchmark_rows": {
+    "v1": 208,
+    "v2": 312
+  },
+  "benchmark_reference_settings_and_metrics_match": {
+    "v1": true,
+    "v2": true
+  },
+  "artifact_report_sha256": {
+    "v1": "5189ffb79dabd36d9cf504426d42b114145000c5610e654a69c3f9463df32787",
+    "v2": "f2a1d02cd38155480c4fbca9e2ab45f6400ff40b705478bb144ae0970ccf14aa"
+  },
+  "single_image": {
+    "status": "review_required",
+    "flagged_pixels": 166,
+    "mask_pixel_count": 166,
+    "source_digest_matches": true,
+    "record_sha256": "13fd05cd223b4585873503a866adce92977ff397d78383cf33f3c0e99efd551d"
+  },
+  "runtime": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "Pillow": "13.0.0"
+  },
+  "evidence": {
+    "job_id": 145045721731,
+    "local_paths_checked": 32,
+    "fixed_evidence_hashes": 8,
+    "utf8_history_blobs_checked": 37,
+    "binary_blobs_skipped": 2,
+    "selected_credential_matches": 0
+  },
+  "dependency_audit": {
+    "job_id": 145045722109,
+    "artifact_id": 15840003702,
+    "runtime_distributions_checked": 3,
+    "known_vulnerabilities_reported": 0
+  },
+  "scope": "Recorded standalone import run; actual synthetic examples and software checks only, no production or independent personal proficiency claim."
+}

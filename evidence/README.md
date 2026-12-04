@@ -75,3 +75,7 @@ The shared public dependency audit flagged the original Pillow version. Pillow w
 ## Scope and next qualification
 
 No private research code or data are published. A real line pilot would require authorized representative factory imagery, independently annotated held-out batches, lighting/camera validation, calibrated decision criteria and safe integration with quality systems and operators. The generated benchmark is not an independent external dataset.
+
+## First standalone repository run
+
+[Run 47334332110](https://github.com/mahdi-gholampour/Steel-Surface-Inspection-Lab/actions/runs/47334332110) on commit `5f727a58e14cf1f4040828aaccad640ecabceb7e` reproduced both protocols and passed their reference comparisons in two pinned environments. [Structured verification](standalone-verification.json). The fixed historical gallery and timing files retain their original provenance; new artifacts have their own run-specific hashes. The gallery was visually reviewed and contains only generated inputs.
