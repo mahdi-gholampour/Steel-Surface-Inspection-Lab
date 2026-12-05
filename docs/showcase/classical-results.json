@@ -1,0 +1,106 @@
+[
+  {
+    "sample_id": "test-v2-clean-0000",
+    "status": "no_anomaly_flagged",
+    "metrics_for_display": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "record": {
+      "schema_version": 1,
+      "shape_hw": [
+        144,
+        216
+      ],
+      "settings": {
+        "method": "detrended",
+        "threshold": 8,
+        "min_area": 12
+      },
+      "status": "no_anomaly_flagged",
+      "quality_reason": null,
+      "operator_review_required": false,
+      "flagged_pixels": 0,
+      "regions": [],
+      "evidence_scope": "Contrast anomalies only; no automatic product acceptance or rejection."
+    },
+    "archive_v2_settings": {
+      "method": "detrended",
+      "threshold": 8,
+      "min_area": 12
+    }
+  },
+  {
+    "sample_id": "test-v2-scratch-0000",
+    "status": "review_required",
+    "metrics_for_display": {
+      "tp": 166,
+      "fp": 0,
+      "fn": 0
+    },
+    "record": {
+      "schema_version": 1,
+      "shape_hw": [
+        144,
+        216
+      ],
+      "settings": {
+        "method": "detrended",
+        "threshold": 8,
+        "min_area": 12
+      },
+      "status": "review_required",
+      "quality_reason": null,
+      "operator_review_required": true,
+      "flagged_pixels": 166,
+      "regions": [
+        {
+          "region_id": 1,
+          "bbox_xyxy": [
+            26,
+            66,
+            99,
+            88
+          ],
+          "area_px": 166,
+          "peak_residual": 49.0
+        }
+      ],
+      "evidence_scope": "Contrast anomalies only; no automatic product acceptance or rejection."
+    },
+    "archive_v2_settings": {
+      "method": "detrended",
+      "threshold": 8,
+      "min_area": 12
+    }
+  },
+  {
+    "sample_id": "stress-v2-blank-0000",
+    "status": "uninspectable",
+    "metrics_for_display": null,
+    "record": {
+      "schema_version": 1,
+      "shape_hw": [
+        144,
+        216
+      ],
+      "settings": {
+        "method": "detrended",
+        "threshold": 8,
+        "min_area": 12
+      },
+      "status": "uninspectable",
+      "quality_reason": "excessive_clipping",
+      "operator_review_required": true,
+      "flagged_pixels": 0,
+      "regions": [],
+      "evidence_scope": "Contrast anomalies only; no automatic product acceptance or rejection."
+    },
+    "archive_v2_settings": {
+      "method": "detrended",
+      "threshold": 8,
+      "min_area": 12
+    }
+  }
+]
