@@ -1,0 +1,30 @@
+name: Verify Steel dashboard source
+'on':
+  push:
+    branches:
+    - main
+  pull_request: {}
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    defaults:
+      run:
+        working-directory: research/steel-dashboard
+    steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      with:
+        persist-credentials: false
+    - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+      with:
+        python-version: '3.12'
+    - name: Install offline verification dependencies
+      run: python -m pip install -r requirements-test.txt playwright==1.65.3
+    - name: Install Chromium
+      run: python -m playwright install --with-deps chromium
+    - name: Verify the original replay contracts
+      run: python -m unittest discover -s tests -v
+    - name: Verify the original dashboard with the fixture
+      run: node --check web/app.js && python qa/browser_fixture.py
