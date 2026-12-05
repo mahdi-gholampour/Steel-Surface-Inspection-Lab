@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10273e">
+  <title>سامانه هوشمند تشخیص عیوب سطح فولاد</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/refinement.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<div id="app">
+  <header class="hero">
+    <div class="factory-photo" aria-hidden="true"></div>
+    <div class="brand-wrap">
+      <div class="brandmark" aria-hidden="true"><svg viewBox="0 0 64 64" width="63" height="63"><path d="M31 4 56 18 31 33 6 18Z" fill="#8bbfff"/><path d="M6 30 31 45 56 30v10L31 55 6 40Z" fill="#0871ef"/><path d="M6 20 31 35 56 20v10L31 45 6 30Z" fill="#3f9bff"/></svg></div>
+      <div class="brand-divider"></div>
+      <div class="brand-text">
+        <h1 id="page-title">پایش هوشمند خط تولید</h1>
+        <p id="page-subtitle">سامانه هوشمند تشخیص عیوب سطح ورق فولادی</p>
+      </div>
+    </div>
+    <div class="hero-note"><span class="hero-dot"></span> نمایش آزمایشی · بازپخش تصاویر ذخیره‌شده</div>
+  </header>
+  <div class="app-shell">
+    <main id="demo2-screen" class="demo-screen">
+      <div class="monitor-toolbar">
+        <div class="monitor-chips"><span class="live-chip" id="monitor-activity">متوقف</span><div class="replay-buttons"><button id="replay-start" type="button" class="btn btn-primary"><span data-icon="play"></span> شروع</button><button id="replay-pause" type="button" class="btn btn-outline" disabled><span data-icon="pause"></span> مکث</button><button id="replay-resume" type="button" class="btn btn-outline" disabled><span data-icon="play"></span> ادامه</button><button id="replay-stop" type="button" class="btn btn-outline" disabled><span data-icon="stop"></span> توقف</button></div></div>
+        <div class="toolbar-secondary"><div class="model-monitor"><span data-icon="layers"></span> مدل فعال: <strong class="fixed-model" dir="ltr">YOLO26s</strong></div><button id="presentation-fullscreen" class="btn btn-outline presentation-btn" type="button" title="نمای تمام‌صفحه داشبورد"><span data-icon="expand"></span><span id="presentation-label">تمام‌صفحه</span></button></div>
+      </div>
+      <details class="frame-card monitor-settings" id="monitor-config">
+        <summary><span data-icon="sliders"></span> تنظیمات بازپخش و تشخیص عیوب<span class="settings-hint">تنظیم منبع تصاویر و پارامترهای تشخیص</span></summary>
+        <div class="monitor-setting-grid">
+          <label class="folder-field">مسیر پوشه تصاویر<input id="monitor-folder" type="text" dir="ltr" autocomplete="off"></label>
+          <label>تعداد فریم<input id="monitor-limit" type="number" lang="en" dir="ltr" min="1" max="1000" value="30"></label>
+          <label>فاصله فریم (ثانیه)<select id="monitor-interval" lang="en" dir="ltr"><option value="0.3">0.3</option><option value="0.5">0.5</option><option value="1" selected>1</option><option value="2">2</option></select></label>
+          <label title="حداقل امتیاز اطمینان مدل برای نمایش تشخیص">آستانه اطمینان<input id="monitor-conf" type="number" lang="en" dir="ltr" min="0.05" max="0.95" step="0.05" value="0.25"></label>
+          <label>اندازه ورودی (پیکسل)<select id="monitor-size" lang="en" dir="ltr"><option value="256">256</option><option value="512" selected>512</option><option value="640">640</option></select></label>
+
+        </div>
+      </details>
+      <div class="metrics metrics-overview">
+            <article class="frame-card metric-card"><span class="metric-icon"><span data-icon="layers"></span></span><h3>تصاویر بررسی‌شده</h3><div class="metric-value" id="monitor-count" dir="ltr">—</div></article>
+            <article class="frame-card metric-card"><span class="metric-icon"><span data-icon="target"></span></span><h3 title="سهم تصاویر دارای حداقل یک تشخیص؛ این شاخص معیار دقت مدل نیست">فریم‌های دارای تشخیص</h3><div class="metric-value" id="monitor-rate" dir="ltr">—</div></article>
+            <article class="frame-card metric-card"><span class="metric-icon"><span data-icon="bell"></span></span><h3>تعداد تشخیص‌های ثبت‌شده</h3><div class="metric-value" id="monitor-detections" dir="ltr">—</div></article>
+            <article class="frame-card metric-card" title="میانه زمان پردازش کامل هر فریم، از آماده‌سازی ورودی تا آماده‌سازی نتایج تشخیص"><span class="metric-icon"><span data-icon="zap"></span></span><h3>میانه زمان پردازش</h3><div class="metric-value" id="monitor-time"><bdi dir="ltr">—</bdi><small>ثانیه</small></div></article>
+          </div>
+      <div class="monitor-grid">
+        <section class="frame-card monitor-viewer">
+          <div class="card-heading monitor-heading"><span data-icon="video"></span><h2>نمای بازپخش سطح ورق</h2><span class="replay-state-tag" id="viewer-status">متوقف</span></div>
+          <div class="image-stage monitor-stage" id="stage-monitor"><canvas id="canvas-monitor" role="img" aria-label="تصویر جاری ورق و محدوده عیوب شناسایی‌شده"></canvas><div class="empty-state" id="empty-monitor"><span data-icon="video"></span><strong>هنوز فریمی پردازش نشده</strong><small>بازپخش را شروع کنید تا تصویر واقعی و کادرهای محدوده عیب نمایش داده شوند</small></div><div class="view-tools"><button id="fullscreen-monitor" class="viewer-tool" type="button" title="تمام صفحه"><span data-icon="expand"></span></button><span id="monitor-frame-name" dir="ltr">—</span></div></div>
+          <div class="monitor-progress"><div class="progress-rail"><div id="progress-value"></div></div><span id="progress-text"><bdi dir="ltr">0 / 0</bdi> فریم</span></div>
+          <div class="frame-meta" aria-label="اطلاعات آخرین تصویر"><div><span>فریم جاری</span><strong id="frame-seq" dir="ltr">—</strong></div><div><span>زمان پردازش فریم</span><strong><bdi id="frame-time" dir="ltr">—</bdi> <small>ثانیه</small></strong></div><div><span>تشخیص‌های فریم</span><strong id="frame-detections" dir="ltr">—</strong></div></div>
+        </section>
+        <section class="monitor-middle">
+          <article class="frame-card donut-card"><div class="card-heading"><span data-icon="pie"></span><h2>توزیع عیوب</h2><span class="card-kicker">7 کلاس عیب</span></div><div class="donut-layout"><div id="donut-chart" class="donut"><div class="donut-hole"><strong id="donut-total" dir="ltr">—</strong><small>تشخیص ثبت‌شده</small></div></div><div id="donut-legend" class="donut-legend"></div></div></article>
+          <article class="frame-card health-card"><div class="card-heading"><span data-icon="settings"></span><h2>وضعیت اجزا</h2></div>
+            <div class="health-row"><span data-icon="folder"></span><span>منبع تصاویر</span><span class="health-indicator" id="health-source">انتخاب نشده</span></div>
+            <div class="health-row"><span data-icon="database"></span><span>ثبت تاریخچه</span><span class="health-indicator" id="health-history">هنوز شروع نشده</span></div>
+            <div class="health-row"><span data-icon="layers"></span><span>مدل تشخیص</span><span class="health-indicator" id="health-model">در حال بررسی</span></div>
+          </article>
+        </section>
+        <section class="monitor-right">
+          <article class="frame-card recent-card"><div class="card-heading"><span data-icon="clock"></span><h2>رویدادهای اخیر</h2><button class="tiny-link" type="button" id="download-history"><span data-icon="download"></span> خروجی تاریخچه</button></div><div class="event-columns" aria-hidden="true"><span>نوع عیب و زمان ثبت</span><span>اطمینان مدل</span></div><div id="recent-events" class="event-list"><div class="no-data">هنوز رویدادی ثبت نشده است</div></div></article>
+
+        </section>
+      </div>
+      <p class="monitor-warning"><span data-icon="info"></span> بازپخش تصاویر ذخیره‌شده؛ بدون اتصال به دوربین یا تجهیزات کنترل خط تولید. درصد فریم‌های دارای تشخیص، معیار دقت مدل نیست.</p>
+    </main>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
